@@ -63,9 +63,3 @@ Open `chatbot_evaluation.ipynb` in your Jupyter environment or IDE, and run the 
 
 1. **Correctness (LLM-as-a-Judge)**: An LLM evaluates the predicted answer against the reference answer and grades it as `CORRECT` or `INCORRECT`.
 2. **Concision**: Checks whether the generated response stays concise (less than 2x the length of the reference answer).
-
----
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
